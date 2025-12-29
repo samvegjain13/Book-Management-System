@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Book Management</h1>
+
+    <!-- Add / Update Book Form -->
+    <h2>Add / Update Book</h2>
+    <form id="bookForm">
+        <input type="hidden" id="bookId">
+        <label>Title</label>
+        <input type="text" id="title" required>
+        <label>Author</label>
+        <input type="text" id="author" required>
+        <button type="submit">Save</button>
+        <button type="button" id="resetBtn">Reset</button>
+    </form>
+
+    <!-- Book Table -->
+    <h2>Book List</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+        <tbody id="bookTableBody">
+        <!-- Rows inserted via JS -->
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
